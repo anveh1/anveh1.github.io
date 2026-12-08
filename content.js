@@ -36,14 +36,14 @@ window.SITE = {
   stats: [
     { value: "15+",   label: "years in data, digital & AI" },
     { value: "$180M+", label: "revenue opportunities identified" },
-    { value: "40",    label: "person analytics organization led" },
+    { value: "30",    label: "person analytics organization led" },
     { value: "120K+", label: "customer questions answered by GenAI" },
   ],
 
   about: {
     heading: "From complex data to measurable results",
     paragraphs: [
-      "I turn complex data into business decisions, and business challenges into measurable results. I'm a data, analytics and digital transformation leader with nearly a decade in the U.S., including leadership roles at The Home Depot, where I lead a 40-person Digital CX and UGC Analytics organization supporting a $25B online business.",
+      "I turn complex data into business decisions, and business challenges into measurable results. I'm a data, analytics and digital transformation leader with nearly a decade in the U.S., including leadership roles at The Home Depot, where I lead a 30-person Digital CX and UGC Analytics organization supporting a $25B online business.",
       "I care most about turning AI from experimentation into business value. At The Home Depot I helped drive AI initiatives that transformed customer feedback analysis, cut manual work by about 83%, improved issue detection, and launched GenAI product Q&A that has answered 120,000+ customer questions. On my own time I build AI-enabled stock valuation apps in Python.",
       "What I bring is strategic thinking with hands-on execution: connecting business goals with data, technology and people, and turning complex challenges into clear priorities. That comes from an unusual path: Captain in an IDF special-forces unit, attorney advising tech startups, analyst at an algo-trading fintech, then a STEM MBA at Carnegie Mellon's Tepper School.",
     ],
@@ -101,9 +101,9 @@ window.SITE = {
       { label: "Attorney, FWMK Law Offices",            start: 2013.7,  end: 2017.5, kind: "work" },
       { label: "STEM MBA, Carnegie Mellon",             start: 2017.6,  end: 2019.4, kind: "edu" },
       { label: "Co-Founder, Mami Kids",                 start: 2018.1,  end: 2020.2, kind: "work" },
-      { label: "Home Depot · eCommerce Ops Manager",    start: 2019.7,  end: 2022.2, kind: "work" },
-      { label: "Home Depot · Sr. Manager, Digital CX",  start: 2022.35, end: 2023.3, kind: "work" },
-      { label: "Home Depot · Sr. Manager, CX & UGC",    start: 2023.35, end: "now",  kind: "work" },
+      { label: "Home Depot · eCommerce Ops Team Lead", start: 2019.7,  end: 2022.2, kind: "work" },
+      { label: "Home Depot · Group Manager, Digital CX", start: 2022.35, end: 2023.3, kind: "work" },
+      { label: "Home Depot · Group Manager, CX & UGC", start: 2023.35, end: "now",  kind: "work" },
     ],
   },
 
@@ -111,11 +111,11 @@ window.SITE = {
   experience: [
     {
       dates: "2023 — Present",
-      title: "Senior Manager, Digital CX & UGC Analytics",
-      company: "The Home Depot",
+      title: "Group Manager, Digital CX & UGC Analytics",
+      company: "The Home Depot", ticker: "NYSE: HD",
       link: "https://www.homedepot.com",
       place: "Atlanta, GA",
-      summary: "Direct a 40-person organization covering Digital Analytics (CX/VoC) and User-Generated Content analytics for a $25B eCommerce business, with a $15M P&L.",
+      summary: "Direct a 30-person organization covering Digital Analytics (CX/VoC) and User-Generated Content analytics for a $25B eCommerce business, with a $5M P&L.",
       highlights: [
         "Identified $180M+ in revenue opportunities across the digital funnel, shaping Product, UX and Technology roadmaps.",
         "Operationalized customer-facing AI (chatbot Q&A, Digital Assistant, review summarization), improving product-to-order rate by 16%.",
@@ -127,8 +127,8 @@ window.SITE = {
     },
     {
       dates: "2022 — 2023",
-      title: "Senior Manager, Digital CX (Voice of the Customer)",
-      company: "The Home Depot",
+      title: "Group Manager, Digital CX (Voice of the Customer)",
+      company: "The Home Depot", ticker: "NYSE: HD",
       link: "",
       place: "Atlanta, GA",
       summary: "",
@@ -142,8 +142,8 @@ window.SITE = {
     },
     {
       dates: "2019 — 2022",
-      title: "Manager, eCommerce Operations (Consumer App & Checkout)",
-      company: "The Home Depot",
+      title: "Team Lead, eCommerce Operations (Consumer App & Checkout)",
+      company: "The Home Depot", ticker: "NYSE: HD",
       link: "",
       place: "Atlanta, GA",
       summary: "",
@@ -170,7 +170,7 @@ window.SITE = {
     {
       dates: "Summer 2018",
       title: "Summer Associate, Product Strategy",
-      company: "Fiserv",
+      company: "Fiserv", ticker: "Nasdaq: FISV",
       link: "https://www.fiserv.com/",
       place: "Alpharetta, GA",
       summary: "",
@@ -218,11 +218,11 @@ window.SITE = {
 
   skills: [
     { group: "AI & Digital Transformation", items: ["Generative AI", "AI product development", "Chatbot integration", "API integration", "Workflow automation"] },
-    { group: "Programming", items: ["Python", "SQL", "GitHub Actions", "Streamlit", "Claude"] },
+    { group: "Programming", items: ["Python", "SQL", "GitHub Actions", "CI/CD", "Streamlit", "Claude Code"] },
     { group: "Data & Analytics", items: ["BigQuery", "GCP", "Tableau", "Power BI", "Adobe Analytics", "Qualtrics", "Quantum Metric", "Bazaarvoice"] },
     { group: "Modeling", items: ["Forecasting", "Regression", "Random Forest", "Valuation modeling", "Conjoint analysis"] },
-    { group: "Delivery", items: ["Jira", "ServiceNow", "Smartsheet", "Miro", "Figma"] },
-    { group: "Leadership", items: ["40-person org", "$15M P&L", "Executive influence", "Vendor strategy"] },
+    { group: "Delivery", items: ["Atlassian Jira", "Trello", "ServiceNow", "Smartsheet", "Miro", "Figma"] },
+    { group: "Leadership", items: ["30-person org", "$5M P&L", "Executive influence", "Vendor strategy"] },
   ],
 
   education: [

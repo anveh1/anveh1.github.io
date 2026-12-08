@@ -170,7 +170,7 @@
         <div class="when">${esc(j.dates)}</div>
         <div>
           <h3>${esc(j.title)}</h3>
-          <div class="org">${j.link ? `<a href="${esc(j.link)}" target="_blank" rel="noopener">${esc(j.company)}</a>` : esc(j.company)}${j.place ? ` <span class="muted">· ${esc(j.place)}</span>` : ""}</div>
+          <div class="org">${j.link ? `<a href="${esc(j.link)}" target="_blank" rel="noopener">${esc(j.company)}</a>` : esc(j.company)}${j.ticker ? ` <span class="muted">(${esc(j.ticker)})</span>` : ""}${j.place ? ` <span class="muted">· ${esc(j.place)}</span>` : ""}</div>
           ${j.summary ? `<p style="margin:10px 0 0">${esc(j.summary)}</p>` : ""}
           ${j.highlights?.length ? `<ul>${j.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
           ${j.tags?.length ? `<div class="tags">${j.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
