@@ -185,8 +185,9 @@ window.SITE = {
       place: "Tel Aviv",
       summary: "",
       highlights: [
-        "Advised tech companies, founders, investors and boards; contributed to multiple capital raises and the launch of 10 startups.",
-        "The only intern of 9 promoted to Associate after the Bar Exam.",
+        "Supported corporate acquisitions totaling $4.5B across gaming, healthcare and digital advertising: negotiated share purchase agreements, ran due diligence and drafted investor rights documents through close.",
+        "Advised 5 multinational tech corporations on entering the Israeli market, and founders, VCs and boards on capital raises and the launch of 10 startups.",
+        "Led legal research and arguments in a successful class action, securing $12.5M for the plaintiff group.",
       ],
       tags: [],
     },
