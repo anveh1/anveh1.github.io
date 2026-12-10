@@ -335,7 +335,10 @@ h3 { font-size: 20px; }
   .g-axis .g-label { display: none; }
   .g-axis .g-track span:nth-child(even) { display: none; }
   .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .rings { grid-template-columns: 1fr; }
+  .rings { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; }
+  .ring { grid-template-columns: 1fr; text-align: left; }
+  .ring svg { grid-row: auto; width: 56px; height: 56px; margin-bottom: 8px; }
+  .ring b { align-self: auto; }
 }
 
 /* ============================================================
@@ -424,3 +427,15 @@ h3 { font-size: 20px; }
 :root[data-style="quant"] .card, :root[data-style="quant"] .hobby { border-radius: 14px; }
 :root[data-style="quant"] .portrait { border-radius: 18px; }
 :root[data-style="quant"] .btn { border-radius: 99px; }
+
+/* ---------- Phone: hero numbers as a tidy 2x2 grid ---------- */
+@media (max-width: 760px) {
+  :root .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  :root .stat { padding: 18px 14px; min-width: 0; }
+  :root .stat b, :root[data-style] .stat b { font-size: 32px; line-height: 1.1; overflow-wrap: anywhere; }
+  :root .stat span { font-size: 13px; line-height: 1.4; display: block; margin-top: 6px; }
+  :root[data-style="ledger"] .stat { border-right: 0; border-bottom: 1px solid var(--line); }
+  :root[data-style="ledger"] .stat:nth-child(odd) { border-right: 1px solid var(--line); }
+  :root[data-style="ledger"] .stat:nth-last-child(-n+2):nth-child(odd),
+  :root[data-style="ledger"] .stat:nth-last-child(-n+2):nth-child(odd) ~ .stat { border-bottom: 0; }
+}

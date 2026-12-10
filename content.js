@@ -200,7 +200,6 @@ window.SITE = {
       highlights: [
         "Ran real-time trading systems and Tier 1 support, keeping 99.9% uptime.",
         "Debugged new releases end to end (QA, troubleshooting, fixes) to keep trading running.",
-        "Trained and mentored new team members to speed up onboarding.",
       ],
       tags: [],
     },
